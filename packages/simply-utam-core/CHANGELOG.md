@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.5.4](https://github.com/SimplySF/simply-utam/compare/%40simplysf%2Fsimply-utam-core%400.5.3...%40simplysf%2Fsimply-utam-core%400.5.4) (2026-11-29)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/core from 9.4.6 to 9.6.0 ([#52](https://github.com/SimplySF/simply-utam/issues/52)) ([f7480ae](https://github.com/SimplySF/simply-utam/commit/f7480ae404bc022d88b289c6c559347d8b3c5085))
+
 ## [0.5.3](https://github.com/SimplySF/simply-utam/compare/%40simplysf%2Fsimply-utam-core%400.5.2...%40simplysf%2Fsimply-utam-core%400.5.3) (2026-11-17)
 
 ### Bug Fixes
